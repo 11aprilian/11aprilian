@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.eiternity.my.id/" target="_blank" rel="noreferrer">
-    <img src="./banner.svg" alt="EiTernity — Aprilian Ihza" width="100%" />
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,50:18181b,100:09090b&height=200&section=header&text=%E2%88%9E%20%20APRILIAN%20IHZA&fontSize=36&fontColor=fafafa&fontAlignY=44&desc=EITERNITY%20%C2%B7%20FULL-STACK%20SOFTWARE%20ENGINEER&descSize=13&descAlignY=66&descColor=a1a1aa" alt="EiTernity — Aprilian Ihza" width="100%" />
   </a>
 </p>
 
